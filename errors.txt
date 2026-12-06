@@ -1,0 +1,26 @@
+   Compiling ml_ci_cd v0.3.1 (/mnt/samsung/RUST/ml_ci_cd)
+error: unknown start of token: \
+   --> tests/integration_tests.rs:105:54
+    |
+105 |             repo_url: "https://example.com".to_string\(\),
+    |                                                      ^
+
+error: unknown start of token: \
+   --> tests/integration_tests.rs:105:56
+    |
+105 |             repo_url: "https://example.com".to_string\(\),
+    |                                                        ^
+
+error: unknown start of token: \
+   --> tests/integration_tests.rs:121:54
+    |
+121 |             repo_url: "https://example.com".to_string\(\),
+    |                                                      ^
+
+error: unknown start of token: \
+   --> tests/integration_tests.rs:121:56
+    |
+121 |             repo_url: "https://example.com".to_string\(\),
+    |                                                        ^
+
+error: could not compile `ml_ci_cd` (test "integration_tests") due to 4 previous errors
